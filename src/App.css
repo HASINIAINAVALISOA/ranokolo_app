@@ -1,0 +1,440 @@
+
+/* Structure globale */
+body, #root {
+  font-family: 'Roboto', 'Calibri', 'Helvetica', 'Arial', sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+* {
+  font-family: 'Roboto', 'Calibri', 'Helvetica', 'Arial', sans-serif;
+}
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;      /* Toute la largeur de l'écran */
+  overflow: hidden;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Barre de navigation et onglets */
+.navbar-custom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width:100vw;
+  padding: 15px 40px;
+  box-sizing: border-box;
+  background-color: white;
+  border-bottom: 5px solid #87ceeb;
+}
+.nav-tabs{
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  padding: 0;
+  margin:0;
+}
+.nav-tabs li {
+  font-family: 'Roboto', 'Calibri', 'Helvetica', 'Arial', sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.tab-item {
+  padding: 8px 20px;
+  border: 1px solid #3498db;
+  border-radius: 20px; /* Forme bulle */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #2c3e50;
+}
+
+.tab-active {
+  padding: 8px 20px;
+  border: 1px solid #3498db;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: #87CEFA; /* BLEU CIEL au clic */
+  font-weight: bold;
+}
+
+.nav-logo{
+  display: flex;
+  align-items:center;
+  gap: 10px;
+}
+.logo-text{
+color:#2196F3;
+font-size:1.8rem;
+font-family: 'Roboto', sans-serif;
+font-weight: 900; /* Style très gras comme sur vos photos */
+letter-spacing: 1px;
+}
+h1, h2, h3, .categorie-header {
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 700;
+}
+.logo-img{
+  height:45px;
+}
+.logout-btn {
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+/* Mise en page Accueil (2 colonnes) */
+.accueil-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  padding: 40px;
+
+}
+
+.accueil-text-content {
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.accueil-sidebar-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.img-frame {
+  width: 100%;
+  height: 180px;
+  background-color: #ececec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.img-frame img{
+  width:100%;
+  height:180px;
+  object-fit: cover;
+}
+/* Formulaire de Connexion */
+.login-card h2{
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 700;
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.login-card {
+  width: 375px;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.login-card h2 {
+  text-align: center;      /* Centre le texte horizontalement */
+  width: 100%;             /* S'assure que le titre utilise tout l'espace pour se centrer */
+  margin-bottom: 20px;     /* Ajoute un petit espace sous le titre */
+  font-family: 'Roboto', 'Calibri', sans-serif; /* Applique votre police demandée */
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.button-group{
+  display: flex;
+  gap: 20px;
+  width:100%;
+  justify-content: center;
+}
+.btn-link {
+  margin-top: 15px;
+  display: block;
+  text-align: center;
+  width: 100%;
+}
+.btn-primary{
+  background-color: #3498db;
+}
+.btn-secondary{
+  background-color: #3498db;
+}
+.btn-link:active{
+  background-color: #3498db;
+}
+/* Footer */
+
+.footer-fixe {
+  background-color: #0047ab; /* Bleu soutenu comme sur l'image */
+  color: white;              /* Texte en blanc */
+  text-align: center;        /* Centrage horizontal du texte */
+  padding: 15px 0;           /* Espacement vertical pour créer la bande */
+  width: 100% !important;         /* Prend toute la largeur */
+  margin-top: auto;          /* Se place toujours en bas de la page */
+  font-size: 0.95rem;        /* Taille de police lisible */
+  border-top: none;          /* Supprime la bordure grise précédente */
+  left: 0;
+  right:0;
+}
+/* Container de la page */
+.offres-page-container {
+  padding: 20px 40px;
+}
+
+/* Titres soulignés */
+
+.categorie-header {
+  border-bottom: 2px solid #3498db;
+  display: inline-block;
+  margin-top: 30px;
+  font-size: 1.4rem;
+}
+
+.categorie-header span {
+  font-weight: normal;
+  font-size: 1rem;
+}
+
+/* Style pour les titres dans les composants (Accueil, À propos, etc.) */
+h1, h2, h3, .categorie-header {
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 700;
+}
+/* La Grille */
+.offres-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* La Carte Individuelle */
+.offre-card {
+  border: 2px solid #3498db;   /* Bordure bleue foncée */
+  background-color: #87CEFA;  /* FOND BLEU CIEL */
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.offre-card:hover {
+  transform: scale(1.02);
+}
+
+/* Zone de l'image (Affiche) */
+.card-image-container {
+  width: 100%;
+  height: 220px;
+  background-color: white;
+  border-bottom: 2px solid #3498db;
+  overflow: hidden;
+}
+
+.card-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;/*remplir la case sans déformer l'image */
+}
+
+/* Zone du texte sous l'image */
+.card-footer-text {
+  padding: 10px;
+  text-align: center;
+  min-height: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.main-text {
+  font-weight: bold;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.sub-text {
+  font-size: 0.8rem;
+  margin-top: 5px;
+}
+.main-viewport {
+  flex: 1;           /* Prend tout l'espace disponible au milieu */
+  width: 100%;       /* Largeur totale */
+  
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box; /* Évite que le padding ne dépasse de l'écran */
+}
+/* On force l'application sur les éléments de texte spécifiques des articles */
+.main-viewport p, 
+.main-viewport li, 
+.main-viewport h3,
+.main-viewport strong,
+.main-viewport span {
+  font-family: 'Roboto', 'Calibri', 'Helvetica', 'Arial', sans-serif !important;
+  line-height: 1.6; /* Améliore la lisibilité des longs textes */
+  color: #333; /* Un gris foncé pour un rendu plus professionnel */
+}
+/* --- SECTION INSCRIPTION --- */
+
+/* Arrière-plan de la page pour faire ressortir le formulaire */
+.inscription-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f0f2f5; /* Gris très clair en fond */
+  min-height: 80vh;
+}
+
+/* Boîte du formulaire */
+.form-box {
+  width: 100%;
+  max-width: 550px; /* Largeur optimale comme sur l'image */
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Espace entre chaque champ */
+}
+
+/* Style des champs (Inputs et Menus déroulants) */
+.form-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #ced4da;
+  border-radius: 8px; /* Coins arrondis comme sur l'image */
+  background-color: #fff;
+  font-size: 1rem;
+  color: #495057;
+  transition: border-color 0.2s;
+  box-sizing: border-box; /* Évite que le champ ne dépasse */
+  font-family: 'Roboto', 'Calibri', 'Helvetica', 'Arial', sans-serif;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color:#87ceeb; /* Bordure bleue quand on clique dedans */
+}
+
+/* Champ de message plus haut */
+.textarea-field {
+  min-height: 110px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* Conteneur des boutons */
+.form-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+/* Boutons Bleus (Envoyer et Supprimer) */
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background-color: #87CEFA;  /* FOND BLEU CIEL */
+  border: none;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  font-family: 'Roboto', 'Calibri', 'Helvetica', 'Arial', sans-serif;
+}
+
+.btn-submit:hover {
+  background-color: #1e88e5; /* Bleu un peu plus sombre au survol */
+}
+
+.btn-submit:active {
+  transform: scale(0.98); /* Petit effet d'enfoncement au clic */
+}
+/* --- SECTION À PROPOS --- */
+.propos-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f8f9fa; /* Fond gris clair de la page */
+  min-height: 80vh;
+}
+
+.propos-card {
+  width: 100%;
+  max-width: 800px; /* Un peu plus large pour le contenu */
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  border: 1px solid #eee;
+  text-align: left; /* Aligne le texte à gauche */
+}
+
+.propos-section {
+  margin-bottom: 25px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.propos-section h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #2c3e50;
+  font-weight: bold; /* Texte en gras pour les titres de section */
+}
+
+.propos-section p, .propos-section ul {
+  margin-top: 8px;
+  margin-left: 50px; /* Indente le texte pour s'aligner avec les icônes */
+}
+
+.propos-section ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.propos-icon-header {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Espace entre l'icône et le titre */
+  margin-bottom: 10px;
+}
+
+.propos-section-icon {
+  width: 35px; /* Taille des grandes icônes de section */
+  height: 35px;
+  object-fit: contain;
+}
+
+.contact-details {
+  border-top: 1px solid #eee;
+  padding-top: 25px;
+  margin-top: 30px;
+}
+
+.contact-item-icon {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espace entre la petite icône et le texte */
+  margin-bottom: 10px;
+  margin-left: 20px; /* Indentation pour les contacts */
+  font-size: 1rem;
+  color: #555;
+}
+
+.small-contact-icon {
+  width: 24px; /* Taille des petites icônes de contact */
+  height: 24px;
+  object-fit: contain;
+}
